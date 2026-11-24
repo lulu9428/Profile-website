@@ -1,0 +1,101 @@
+[
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\drive-download-20261120T105632Z-1-001\\天空（更新）.png",
+    "web": "sky.webp",
+    "crop": "bottom 16:9"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\drive-download-20261120T105632Z-1-001\\馬路（更新）.png",
+    "web": "street.webp",
+    "crop": "bottom 16:9"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\drive-download-20261120T105632Z-1-001\\廚房（更新）.png",
+    "web": "kitchen.webp",
+    "crop": "bottom 16:9"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\drive-download-20261120T105632Z-1-001\\海報.png",
+    "web": "poster.webp",
+    "crop": "full image"
+  },
+  {
+    "source": "tmp\\flip\\campus-4-4.png",
+    "web": "campus.webp",
+    "crop": "full image"
+  },
+  {
+    "source": "tmp\\flip\\decathlon-3-3.png",
+    "web": "decathlon.webp",
+    "crop": "full image"
+  },
+  {
+    "source": "tmp\\flip\\campus-9-0.png",
+    "web": "wiring.webp",
+    "crop": "full image"
+  },
+  {
+    "source": "tmp\\flip\\campus-9-1.png",
+    "web": "rod.webp",
+    "crop": "full image"
+  },
+  {
+    "source": "tmp\\flip\\campus-9-3.png",
+    "web": "button.webp",
+    "crop": "full image"
+  },
+  {
+    "source": "tmp\\flip\\campus-5-0.png",
+    "web": "setup-early.webp",
+    "crop": "full image"
+  },
+  {
+    "source": "tmp\\flip\\campus-5-2.png",
+    "web": "setup-later.webp",
+    "crop": "full image"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\起始動畫（藍）-20261120T105831Z-1-001",
+    "web": [
+      "blue.webp",
+      "blue.mp4",
+      "blue-poster.webp"
+    ],
+    "frames": 36,
+    "fps": 12,
+    "crop": [
+      0,
+      840,
+      1920,
+      1080
+    ],
+    "note": "Preview speed pending original Unity FPS confirmation; no frame sequences copied to website"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\起始動畫（紅）-20261120T105831Z-1-001",
+    "web": [
+      "red.webp",
+      "red.mp4",
+      "red-poster.webp"
+    ],
+    "frames": 16,
+    "fps": 12,
+    "crop": [
+      0,
+      840,
+      1920,
+      1080
+    ],
+    "note": "Preview speed pending original Unity FPS confirmation; no frame sequences copied to website"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\那麼，你準備好了嗎!.mp4",
+    "web": "instruction.mp4",
+    "processing": "copied without re-encoding"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\816865876.268868.mp4",
+    "web": "exhibition.mp4",
+    "processing": "copied without re-encoding"
+  }
+]

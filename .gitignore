@@ -1,2 +1,5 @@
 # Local source backups; website uses the optimized files outside originals.
 /assets/**/originals/
+
+# Original game recording; optimized website copy is in landing-analysis.
+/assets/Falling.mp4

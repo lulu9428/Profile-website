@@ -1,0 +1,73 @@
+[
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\落點分析.pdf",
+    "page": 1,
+    "embedded_image": "X4.jpg",
+    "copy": "cover.jpg"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\drive-download-20261118T135731Z-1-001\\開始\\黑板.png",
+    "copy": "blackboard.png"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\drive-download-20261118T135731Z-1-001\\背景\\1-1.png",
+    "copy": "background-1-1.png"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\drive-download-20261118T135731Z-1-001\\背景\\1-2.png",
+    "copy": "background-1-2.png"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\drive-download-20261118T135731Z-1-001\\背景\\2-1.png",
+    "copy": "background-2-1.png"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\drive-download-20261118T135731Z-1-001\\背景\\2-2.png",
+    "copy": "background-2-2.png"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\drive-download-20261118T135731Z-1-001\\背景\\3-1.png",
+    "copy": "background-3-1.png"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\drive-download-20261118T135731Z-1-001\\背景\\3-2.png",
+    "copy": "background-3-2.png"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\drive-download-20261118T135731Z-1-001\\背景\\3-3.png",
+    "copy": "background-3-3.png"
+  },
+  {
+    "source": "C:\\Users\\Lulu Zhang\\Downloads\\drive-download-20261118T135731Z-1-001\\背景\\3-4.png",
+    "copy": "background-3-4.png"
+  },
+  {
+    "source": "D:/Profile-website/assets/falling-images/339.jpg",
+    "copy": "screen-1.jpg"
+  },
+  {
+    "source": "D:/Profile-website/assets/falling-images/341.jpg",
+    "copy": "screen-2.jpg"
+  },
+  {
+    "source": "D:/Profile-website/assets/falling-images/343.jpg",
+    "copy": "screen-3.jpg"
+  },
+  {
+    "source": "D:/Profile-website/assets/falling-images/345.jpg",
+    "copy": "screen-4.jpg"
+  },
+  {
+    "source": "D:/Profile-website/assets/falling-images/347.jpg",
+    "copy": "screen-5.jpg"
+  },
+  {
+    "source": "D:/Profile-website/assets/falling-images/349.jpg",
+    "copy": "screen-6.jpg"
+  },
+  {
+    "source": "D:/Profile-website/assets/Falling.mp4",
+    "copy": "falling.mp4",
+    "processing": "H.264 CRF 20; original dimensions and variable frame timing; original AAC audio copied; faststart"
+  }
+]
