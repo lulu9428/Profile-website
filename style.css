@@ -4375,7 +4375,8 @@ body:not(.reduce-motion) .work-card[href="#/works/lion-dance"]:hover .real-cover
 .cc-stage { display:grid; place-items:center; }
 .cc-stage iframe { aspect-ratio:3/2; max-width:600px; }
 .cc-stage:is([data-id=clock],[data-id=smile]) iframe { aspect-ratio:1; max-width:400px; }
-.work-card[href="#/works/creative-coding"] .real-cover img { object-fit:contain; background:#eee6ef; }
+.work-card[href="#/works/creative-coding"] .real-cover { display:flex; justify-content:center; align-items:center; gap:3%; background:transparent !important; }
+.work-card[href="#/works/creative-coding"] .real-cover img { position:static; width:auto; height:90%; max-width:46%; object-fit:contain; box-shadow:0 4px 12px #4035271a; }
 body .work-card[href="#/works/creative-coding"]:hover .real-cover img { transform:none; }
 @media(max-width:850px){
   .cc-intro,.cc-columns,.cc-poster { grid-template-columns:minmax(0,1fr); gap:16px; }
@@ -4401,3 +4402,6 @@ body .work-card[href="#/works/creative-coding"]:hover .real-cover img { transfor
 .cc-posters figure {display:grid;grid-template-columns:42% 1fr;gap:16px;align-items:center}
 .cc-posters figcaption {padding:0}
 }
+
+.cc-cover-pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4%; padding:4% 16% 4% 0; background:transparent; }
+.cc-cover-pair img { box-shadow:0 4px 12px #4035271a; }
